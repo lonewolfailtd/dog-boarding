@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@executeautomation/playwright-mcp-server"]
+    },
+    "firecrawl": {
+      "command": "npx",
+      "args": ["-y", "firecrawl-mcp"],
+      "env": {
+        "FIRECRAWL_API_KEY": "fc-8d3e0cfe9d1749ff9ff79f470bc3c31c"
+      }
+    },
+    "context": {
+      "command": "npx",
+      "args": ["-y", "@context/mcp"]
+    }
+  }
+}
